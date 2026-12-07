@@ -1,0 +1,3 @@
+<marquee behavior="scroll" direction="left">
+Demo scrolling text... right to left!
+</marquee>
